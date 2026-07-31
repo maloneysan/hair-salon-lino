@@ -15,7 +15,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.8; text-wrap: pretty; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.8; text-wrap: pretty; word-break: auto-phrase; }
 a { color: inherit; text-decoration: none; }
 img { max-width: 100%; display: block; }
 .demo-note { background: var(--ink); color: #fff; text-align: center; font-size: 11px; letter-spacing: .16em; padding: 5px 16px; }
