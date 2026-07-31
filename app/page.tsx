@@ -40,9 +40,8 @@ export default function Home() {
         <div className="hero-copy">
           <p className="eyebrow light">HAIR, LIFE, AND YOU.</p>
           <h1>
-            今日のわたしに、
-            <br />
-            ちょうどいい髪。
+            <span className="heading-line"><span className="heading-part">今日のわたしに、</span></span>
+            <span className="heading-line"><span className="heading-part">ちょうどいい髪。</span></span>
           </h1>
           <p className="hero-lead">
             肩の力を抜いて、いつもの自分を少し好きになれる。
@@ -64,7 +63,10 @@ export default function Home() {
       <section className="intro section" id="concept">
         <div className="section-kicker">CONCEPT</div>
         <div className="intro-grid">
-          <h2>きれいが続くと、<br />毎日はもっと軽やかになる。</h2>
+          <h2>
+            <span className="heading-line"><span className="heading-part">きれいが続くと、</span></span>
+            <span className="heading-line"><span className="heading-part">毎日はもっと</span><span className="heading-part">軽やかになる。</span></span>
+          </h2>
           <div className="intro-body">
             <p>
               サロンを出た日だけではなく、次にお会いする日まで。
@@ -82,7 +84,10 @@ export default function Home() {
         <div className="section-heading-row">
           <div>
             <div className="section-kicker">OUR PROMISE</div>
-            <h2>心地よく過ごせる、<br />3つの約束。</h2>
+            <h2>
+              <span className="heading-line"><span className="heading-part">心地よく過ごせる、</span></span>
+              <span className="heading-line"><span className="heading-part">3つの約束。</span></span>
+            </h2>
           </div>
           <p>初めての方にも安心していただけるよう、<br />一人ひとりに向き合う時間を大切にしています。</p>
         </div>
@@ -102,7 +107,10 @@ export default function Home() {
         <div className="menu-head">
           <div>
             <div className="section-kicker">MENU &amp; PRICE</div>
-            <h2>あなたの毎日に合わせた<br />メニューをご提案します。</h2>
+            <h2>
+              <span className="heading-line"><span className="heading-part">あなたの毎日に</span><span className="heading-part">合わせた</span></span>
+              <span className="heading-line"><span className="heading-part">メニューを</span><span className="heading-part">ご提案します。</span></span>
+            </h2>
           </div>
           <p>表示価格はすべて税込です。髪の長さや状態により料金が変わる場合は、施術前にお伝えします。</p>
         </div>
@@ -128,7 +136,10 @@ export default function Home() {
           </div>
           <div className="stylist-copy">
             <div className="section-kicker">STYLIST</div>
-            <h2>髪のことも、<br />その先の毎日も。</h2>
+            <h2>
+              <span className="heading-line"><span className="heading-part">髪のことも、</span></span>
+              <span className="heading-line"><span className="heading-part">その先の毎日も。</span></span>
+            </h2>
             <p className="stylist-name"><span>Owner stylist</span> 高橋 美咲</p>
             <p>
               都内サロンで10年間経験を積み、2022年にLinoをオープンしました。
@@ -146,7 +157,10 @@ export default function Home() {
         <div className="visit-grid">
           <div>
             <div className="section-kicker">ACCESS</div>
-            <h2>お会いできることを、<br />楽しみにしています。</h2>
+            <h2>
+              <span className="heading-line"><span className="heading-part">お会いできることを、</span></span>
+              <span className="heading-line"><span className="heading-part">楽しみにしています。</span></span>
+            </h2>
             <dl className="info-list">
               <div><dt>住所</dt><dd>東京都渋谷区恵比寿西1-2-3 Linoビル 2F</dd></div>
               <div><dt>アクセス</dt><dd>恵比寿駅 西口より徒歩4分</dd></div>
@@ -170,7 +184,10 @@ export default function Home() {
       <section className="reserve" id="reserve">
         <div>
           <p className="eyebrow light">RESERVATION</p>
-          <h2>髪を整える時間が、<br />心をほどく時間になりますように。</h2>
+          <h2>
+            <span className="heading-line"><span className="heading-part">髪を整える時間が、</span></span>
+            <span className="heading-line"><span className="heading-part">心をほどく時間に</span><span className="heading-part">なりますように。</span></span>
+          </h2>
           <p>ご予約はWebまたはお電話で承っています。</p>
         </div>
         <div className="reserve-actions">
